@@ -1,0 +1,18 @@
+[general]
+name=MGWR 多尺度地理加权回归
+qgisMinimumVersion=3.28
+qgisMaximumVersion=3.99
+description=Multiscale geographically weighted regression (MGWR) and GWR for point layers, with per-variable bandwidths, coefficient layer and summary CSV.
+about=为 QGIS Processing 提供 MGWR 与 GWR 两种空间回归算法。基于 PySAL 生态的 mgwr 库实现，支持 Gaussian 与 Bisquare 核函数、自适应 k 近邻与固定距离两种带宽类型，可用 AICc 自动搜索带宽或手动指定上下界。输出包含截距系数、各自变量系数、邻域局部 R 方与残差的点图层，并生成含带宽、AICc、调整 R 方、样本数与耗时的统计 CSV。字段采用中文别名显示，便于中文教学与成果表达。
+version=0.1.0
+author=李义振
+email=lyz2006lyz@qq.com
+changelog=0.1.0 首个版本：提供 MGWR 与 GWR 两种模型，支持 Gaussian / Bisquare 核函数与自适应、固定距离带宽，输出系数图层、邻域局部 R 方、残差与统计表。
+experimental=False
+deprecated=False
+tags=mgwr,gwr,geographically weighted regression,spatial regression,regression
+category=Vector
+hasProcessingProvider=yes
+homepage=https://github.com/wan-1-hub/qgis-mgwr-plugin
+repository=https://github.com/wan-1-hub/qgis-mgwr-plugin
+tracker=https://github.com/wan-1-hub/qgis-mgwr-plugin/issues
